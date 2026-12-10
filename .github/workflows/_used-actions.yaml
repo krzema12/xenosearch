@@ -12,7 +12,7 @@ jobs:
     steps:
       # List used actions below, as subsequent "- uses" items:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
       - uses: actions/setup-python@v5
       - uses: gradle/gradle-build-action@v3
       - uses: JamesIves/github-pages-deploy-action@v4
